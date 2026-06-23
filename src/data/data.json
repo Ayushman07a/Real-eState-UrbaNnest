@@ -1,0 +1,184 @@
+{
+  "Header": {
+    "title": "Find Your Dream Home",
+    "paragraph": "UrbanNest Realty connects buyers, sellers, and investors with premium properties across the city. Trusted by thousands of families since 2008."
+  },
+  "About": {
+    "paragraph": "At UrbanNest Realty, we believe every family deserves a place they love. With over 15 years of market expertise and a portfolio of 5,000+ successful transactions, our dedicated team guides you through every step — from your first viewing to the final handshake. We specialize in residential homes, luxury apartments, commercial spaces, and investment properties across Ahmedabad and beyond.",
+    "Why": [
+      "15+ Years of Market Experience",
+      "5,000+ Successful Deals Closed",
+      "Certified Property Valuators",
+      "Legal & Documentation Support"
+    ],
+    "Why2": [
+      "Zero Hidden Charges Policy",
+      "24/7 Client Support",
+      "Pan-City Property Network",
+      "Guaranteed Best Price"
+    ]
+  },
+  "Gallery": [
+    {
+      "title": "Luxury Villa — Satellite",
+      "largeImage": "img/portfolio/01-large.png",
+      "smallImage": "img/portfolio/01-small.jpg"
+    },
+    {
+      "title": "Premium Apartment — Bodakdev",
+      "largeImage": "img/portfolio/02-large.png",
+      "smallImage": "img/portfolio/02-small.jpg"
+    },
+    {
+      "title": "Commercial Office — SG Highway",
+      "largeImage": "img/portfolio/03-large.jpg",
+      "smallImage": "img/portfolio/03-small.jpg"
+    },
+    {
+      "title": "3 BHK Flat — Prahlad Nagar",
+      "largeImage": "img/portfolio/04-large.jpg",
+      "smallImage": "img/portfolio/04-small.jpg"
+    },
+    {
+      "title": "Row House — Shilaj",
+      "largeImage": "img/portfolio/05-large.jpg",
+      "smallImage": "img/portfolio/05-small.jpg"
+    },
+    {
+      "title": "Penthouse — Thaltej",
+      "largeImage": "img/portfolio/06-large.jpg",
+      "smallImage": "img/portfolio/06-small.jpg"
+    },
+    {
+      "title": "Retail Shop — CG Road",
+      "largeImage": "img/portfolio/07-large.jpg",
+      "smallImage": "img/portfolio/07-small.jpg"
+    },
+    {
+      "title": "Studio Apartment — Maninagar",
+      "largeImage": "img/portfolio/08-large.jpg",
+      "smallImage": "img/portfolio/08-small.jpg"
+    },
+    {
+      "title": "Bungalow — Bopal",
+      "largeImage": "img/portfolio/09-large.jpg",
+      "smallImage": "img/portfolio/09-small.jpg"
+    }
+  ],
+  "Services": [
+    {
+      "icon": "fa fa-home",
+      "name": "Buy a Property",
+      "text": "Browse verified residential and commercial listings across the city. Our agents match you with properties that fit your budget, lifestyle, and investment goals."
+    },
+    {
+      "icon": "fa fa-tags",
+      "name": "Sell Your Property",
+      "text": "Get the best market price for your property. We handle valuation, photography, listing, negotiations, and legal paperwork — end to end."
+    },
+    {
+      "icon": "fa fa-key",
+      "name": "Rental Management",
+      "text": "Hassle-free rental services for landlords and tenants. We screen tenants, draft agreements, and manage the property on your behalf."
+    },
+    {
+      "icon": "fa fa-line-chart",
+      "name": "Investment Consulting",
+      "text": "Maximize your returns with data-driven property investment advice. Identify high-growth zones and build a profitable real estate portfolio."
+    },
+    {
+      "icon": "fa fa-building",
+      "name": "Commercial Spaces",
+      "text": "Office spaces, retail shops, warehouses, and co-working setups for businesses of all sizes. Prime locations with flexible lease terms."
+    },
+    {
+      "icon": "fa fa-file-text",
+      "name": "Legal & Documentation",
+      "text": "From title verification to registration, our legal experts ensure every transaction is safe, transparent, and fully compliant with local regulations."
+    }
+  ],
+  "Testimonials": [
+    {
+      "img": "img/testimonials/01.jpg",
+      "text": "UrbanNest helped us find our perfect 3BHK in Prahlad Nagar within two weeks. The team was transparent about pricing and handled all the paperwork. Truly stress-free!",
+      "name": "Ravi & Priya Shah"
+    },
+    {
+      "img": "img/testimonials/02.jpg",
+      "text": "I sold my commercial property at SG Highway for 12% above my asking price. Their market knowledge and negotiation skills are unmatched in the city.",
+      "name": "Mehul Patel"
+    },
+    {
+      "img": "img/testimonials/03.jpg",
+      "text": "As a first-time homebuyer I was nervous, but the UrbanNest team guided me every step of the way. I got my dream flat in Satellite under my budget!",
+      "name": "Anjali Desai"
+    },
+    {
+      "img": "img/testimonials/04.jpg",
+      "text": "Their rental management service is excellent. My property in Bodakdev has been consistently occupied with quality tenants. Zero headaches on my end.",
+      "name": "Dinesh Mehta"
+    },
+    {
+      "img": "img/testimonials/05.jpg",
+      "text": "UrbanNest's investment advisory helped me identify three high-growth areas. My portfolio has appreciated 28% in two years. I recommend them to every investor.",
+      "name": "Kavita Joshi"
+    },
+    {
+      "img": "img/testimonials/06.jpg",
+      "text": "Professional, honest, and efficient. They found me a beautiful row house in Shilaj and had everything registered within a month. Outstanding experience.",
+      "name": "Nikhil & Sarita Agarwal"
+    }
+  ],
+  "Team": [
+    {
+      "img": "img/team/01.jpg",
+      "name": "Rajesh Sharma",
+      "job": "Founder & CEO"
+    },
+    {
+      "img": "img/team/02.jpg",
+      "name": "Pooja Mehta",
+      "job": "Head of Sales"
+    },
+    {
+      "img": "img/team/03.jpg",
+      "name": "Amit Trivedi",
+      "job": "Senior Property Consultant"
+    },
+    {
+      "img": "img/team/04.jpg",
+      "name": "Sneha Kapoor",
+      "job": "Legal & Documentation Head"
+    }
+  ],
+  "Contact": {
+    "address": "302 Shivalik Plaza, Anand Nagar Road, Satellite, Ahmedabad — 380015",
+    "phone": "+91 98765 43210",
+    "email": "hello@urbannestrealty.in",
+    "facebook": "https://facebook.com/urbannestrealty",
+    "twitter": "https://twitter.com/urbannestrealty",
+    "youtube": "https://youtube.com/@urbannestrealty"
+  },
+  "Features": [
+    {
+      "icon": "fa fa-search",
+      "title": "Smart Property Search",
+      "text": "Filter by location, budget, BHK, and property type to find listings that match exactly what you're looking for."
+    },
+    {
+      "icon": "fa fa-shield",
+      "title": "100% Verified Listings",
+      "text": "Every property on our platform is physically verified by our agents. No fake listings, no surprises."
+    },
+    {
+      "icon": "fa fa-handshake-o",
+      "title": "Expert Negotiation",
+      "text": "Our seasoned agents negotiate the best deal on your behalf — whether you're buying, selling, or renting."
+    },
+    {
+      "icon": "fa fa-lock",
+      "title": "Safe Transactions",
+      "text": "End-to-end legal support with full title checks, agreement drafting, and secure payment processing."
+    }
+  ]
+}
